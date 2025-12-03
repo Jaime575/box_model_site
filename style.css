@@ -1,0 +1,42 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+.content-box {
+    background: rgb(219, 84, 84);
+}
+
+.padding-box {
+    background: rgb(169, 248, 169);
+    padding: 100px;
+}
+
+.border-box {
+    background: lightblue;
+    border: 67px solid navy;
+}
+
+.margin-box {
+    background: lavender;
+    border: 2px solid purple;
+    margin: 1px;
+}
+
+.full-box {
+    background: rgb(255, 163, 163);
+    padding: 10px;
+    border: 2px dashed rgb(4, 0, 255);
+    margin: 100px;
+}
+
+.content-box,
+.padding-box,
+.border-box,
+.margin-box,
+.full-box {
+    width: 250px;
+    min-height: 60px;
+    margin-bottom: 30px;
+}
